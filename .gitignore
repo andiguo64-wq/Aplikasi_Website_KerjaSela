@@ -1,0 +1,23 @@
+# Environment & local configuration
+.env
+config/local.php
+
+# Uploaded user files (keep directory placeholders)
+public/uploads/cvs/*.pdf
+public/uploads/logos/*
+!public/uploads/cvs/.htaccess
+!public/uploads/cvs/.gitkeep
+!public/uploads/logos/.htaccess
+!public/uploads/logos/.gitkeep
+
+# Logs & temporary artifacts
+storage/logs/*.log
+!storage/logs/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.zip
